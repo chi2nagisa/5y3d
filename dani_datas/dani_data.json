@@ -21843,12 +21843,12 @@
             },
             {
               "order": 3,
-              "song_id": -1,
+              "song_id": 1524,
               "name": "resume:story",
               "difficulty": 5,
               "stars": 10,
               "notes": 1042,
-              "name_zh": null
+              "name_zh": "resume:story"
             }
           ]
         },
@@ -21952,12 +21952,12 @@
             },
             {
               "order": 3,
-              "song_id": -1,
+              "song_id": 1522,
               "name": "HYPERNOVA",
               "difficulty": 5,
               "stars": 10,
               "notes": 1303,
-              "name_zh": null
+              "name_zh": "HYPERNOVA"
             }
           ]
         },
@@ -22061,12 +22061,12 @@
             },
             {
               "order": 3,
-              "song_id": -1,
+              "song_id": 1523,
               "name": "Vrykolakas",
               "difficulty": 5,
               "stars": 10,
               "notes": 1346,
-              "name_zh": null
+              "name_zh": "Vrykolakas"
             }
           ]
         },
@@ -22152,30 +22152,30 @@
           "songs": [
             {
               "order": 1,
-              "song_id": -1,
+              "song_id": 1530,
               "name": "Nivalis*Anima",
               "difficulty": 5,
               "stars": 10,
               "notes": 1326,
-              "name_zh": null
+              "name_zh": "Nivalis*Anima"
             },
             {
               "order": 2,
-              "song_id": -1,
+              "song_id": 1531,
               "name": "魔宵月",
               "difficulty": 5,
               "stars": 10,
               "notes": 1013,
-              "name_zh": null
+              "name_zh": "魔宵月"
             },
             {
               "order": 3,
-              "song_id": -1,
+              "song_id": 1532,
               "name": "銀の黎明か、黒の晶華か。",
               "difficulty": 5,
               "stars": 10,
               "notes": 1501,
-              "name_zh": null
+              "name_zh": "银色黎明，抑或是黑色晶华"
             }
           ]
         }
