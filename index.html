@@ -1078,9 +1078,9 @@
         high_score_result: [
           toNumeric(item.good_cnt ?? item.good ?? item.great ?? item.great_cnt ?? item.great_count ?? item.good_count),
           toNumeric(item.ok_cnt ?? item.ok ?? item.ok_count),
-          toNumeric(item.ng_cnt ?? item.bad ?? item.miss ?? item.bad_cnt ?? item.ng_count ?? item.miss_count),
-          toNumeric(item.pound_cnt ?? item.drumroll ?? item.roll ?? item.roll_cnt),
-          toNumeric(item.combo_cnt ?? item.combo ?? item.maxCombo ?? item.max_combo)
+          toNumeric(item.ng_cnt ?? item.bad ?? item.miss ?? item.bad_cnt ?? item.ng_count ?? item.miss_count ?? item.bad_count),
+          toNumeric(item.pound_cnt ?? item.drumroll ?? item.roll ?? item.roll_cnt ?? item.drumroll_count),
+          toNumeric(item.combo_cnt ?? item.combo ?? item.maxCombo ?? item.max_combo ?? item.combo_count)
         ]
       };
     }
